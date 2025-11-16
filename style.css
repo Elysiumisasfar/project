@@ -1,0 +1,22 @@
+#xyz > div {
+    display: -webkit-flex;
+    display: -ms-flex;
+    display: flex;
+    -webkit-flex-flow: row wrap;
+    flex-flow: row wrap;
+    width: 140px;
+    height: 140px;
+    background: #db6060;
+    }
+    
+    #xyz > div > div {
+      margin: 2px;
+      width: 30px;
+      min-height: 30px;
+      background: #b46c25;
+    }
+    
+    #w3r {
+      -webkit-align-content: flex-start;
+      align-content: flex-end;
+    }
